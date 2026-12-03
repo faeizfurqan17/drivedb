@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in the app or the SDK doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Never paste a connection string, token or private data here: issues are public.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - The web app (drivedb.live)
+        - The JavaScript SDK (@faeizfurqan/drivedb)
+        - The HTTP API
+        - The documentation
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+  - type: textarea
+    id: code
+    attributes:
+      label: Code or error message
+      description: For SDK problems, a short snippet and the full error (with its `code`).
+      render: shell
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: e.g. Chrome 131 on macOS, or Node 22 with @faeizfurqan/drivedb 0.1.2
